@@ -14,11 +14,11 @@ The application provides an interactive environment where users can practice dif
 
 | Home Screen | Games Library |
 |:---:|:---:|
-| ![Home Screen](docs/screenshots/home.png) | ![Games Library](docs/screenshots/games.png) |
+| ![Home Screen](screenshots/Home.png) | ![Games Library](screenshots/Games.png) |
 
 | Cognitive Training | Progress Dashboard |
 |:---:|:---:|
-| ![Game Screen](docs/screenshots/game.png) | ![Progress Screen](docs/screenshots/progress.png) |
+| ![Game Screen](screenshots/ColorStroopGame.png) | ![Progress Screen](screenshots/Progress.png) |
 
 ### 🎥 Application Demo
 
