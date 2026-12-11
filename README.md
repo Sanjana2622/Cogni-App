@@ -18,7 +18,7 @@ The application provides an interactive environment where users can practice dif
 
 | Cognitive Training | Progress Dashboard |
 |:---:|:---:|
-| ![Game Screen](screenshots/ColorStroopGame.png) | ![Progress Screen](screenshots/Progress.png) |
+| ![Game Screen](screenshots/ColorStroopGame.png) | ![Progress Screen](screenshots/ProgressDashboard.png) |
 
 ### 🎥 Application Demo
 
