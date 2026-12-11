@@ -22,7 +22,7 @@ The application provides an interactive environment where users can practice dif
 
 ### 🎥 Application Demo
 
-**Watch Cogni in action:** [View Application Demo](YOUR_DEMO_VIDEO_URL)
+**Watch Cogni in action:** [View Application Demo](https://drive.google.com/file/d/1cnGSkaKhtUby71lRFrjw3aao0M4VBDgX/view?usp=sharing)
 
 <!-- Replace the link above with your uploaded GitHub video or demo URL. -->
 
